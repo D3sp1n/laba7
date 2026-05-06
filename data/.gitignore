@@ -1,0 +1,5 @@
+Diachenko/
+.idea/
+__pycache__/
+*.pyc
+data/~$*.xlsx
